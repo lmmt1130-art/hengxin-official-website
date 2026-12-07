@@ -1,0 +1,14 @@
+---
+deployment:
+  tasks:
+    - |
+      set -eu
+      deploy_path="${HOME:?}/public_html"
+      test -d "$deploy_path"
+      test -d assets
+      test -f index.html
+      test -f sitemap.xml
+      test -f googleda26e0e4a5f1311e.html
+      /bin/cp -R -- assets "$deploy_path/"
+      /bin/cp -- sitemap.xml googleda26e0e4a5f1311e.html "$deploy_path/"
+      /bin/cp -- index.html "$deploy_path/"
