@@ -1,9 +1,15 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url>
-    <loc>https://grofresh.tw/</loc>
-    <lastmod>2026-12-07</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>1.0</priority>
-  </url>
+  <url><loc>https://grofresh.tw/</loc></url>
+  <url><loc>https://grofresh.tw/about/</loc></url>
+  <url><loc>https://grofresh.tw/catalog/</loc></url>
+  <url><loc>https://grofresh.tw/quality/</loc></url>
+  <url><loc>https://grofresh.tw/insights/</loc></url>
+  <url><loc>https://grofresh.tw/insights/food-purchasing-cost/</loc></url>
+  <url><loc>https://grofresh.tw/insights/salmon-quality/</loc></url>
+  <url><loc>https://grofresh.tw/insights/kitchen-standardization/</loc></url>
+  <url><loc>https://grofresh.tw/insights/mackerel-selection/</loc></url>
+  <url><loc>https://grofresh.tw/insights/seafood-pricing/</loc></url>
+  <url><loc>https://grofresh.tw/insights/seafood-shortage/</loc></url>
+  <url><loc>https://grofresh.tw/contact/</loc></url>
 </urlset>

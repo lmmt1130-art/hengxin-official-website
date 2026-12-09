@@ -9,6 +9,10 @@ deployment:
       test -f index.html
       test -f sitemap.xml
       test -f googleda26e0e4a5f1311e.html
+      for section in about catalog quality insights contact; do
+        test -f "$section/index.html"
+      done
       /bin/cp -R -- assets "$deploy_path/"
+      /bin/cp -R -- about catalog quality insights contact "$deploy_path/"
       /bin/cp -- sitemap.xml googleda26e0e4a5f1311e.html "$deploy_path/"
       /bin/cp -- index.html "$deploy_path/"
