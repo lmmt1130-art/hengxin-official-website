@@ -53,3 +53,5 @@
 .sgs-viewer-close{position:absolute;right:15px;top:12px}
 @media(max-width:800px){#quality .sgs-report-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:550px){#quality .sgs-report-grid{grid-template-columns:1fr}#quality .sgs-card{flex-direction:row}#quality .sgs-card>img{width:35%;height:180px;border-bottom:0;border-right:1px solid #e3e9e6}#quality .sgs-card-body{flex:1;padding:12px}}
+.catalog .item .series-photo{height:auto;aspect-ratio:1 / 1}
+.catalog .item .catalog-product-photo{object-fit:contain;background:#fff}
