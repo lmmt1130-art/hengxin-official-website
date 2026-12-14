@@ -59,3 +59,66 @@
 .hero-brand{display:flex;align-items:center;justify-content:flex-start;width:92px;height:62px;margin-top:22px;transform:translateY(24px)}.hero-brand img{display:block;width:100%;height:100%;object-fit:contain;object-position:left center}@media(max-width:800px){.hero-brand{width:78px;height:53px;margin-top:18px;transform:translateY(16px)}}
 
 .footer-brand{display:inline-flex;align-items:flex-end;gap:9px;margin-top:8px;font-size:.78em;line-height:1.2;font-weight:400}.footer-brand-logo{display:block;width:61px;height:46px;object-fit:contain}.footer-brand a{margin-bottom:3px;white-space:nowrap}
+
+/* Procurement guidance */
+.procurement-answer{font-weight:600;line-height:1.75}
+.procurement-checklist{margin:24px 0}
+.procurement-checklist li{margin:6px 0}
+.procurement-faq{padding:14px 0;border-bottom:1px solid #eadfe3}
+.procurement-faq summary{cursor:pointer;color:var(--dark);font-weight:700}
+.procurement-faq p{margin:10px 0}
+#products,.procurement-guide,.procurement-faq,.procurement-checklist{scroll-margin-top:100px}
+
+/* Site footer navigation */
+.site-footer{background:#172126;padding:44px 0 20px;scroll-margin-top:88px}
+.site-footer .footer-layout{display:grid;grid-template-columns:minmax(190px,1.35fr) repeat(3,minmax(0,1fr));gap:32px}
+.site-footer .footer-home{display:inline-block;font-size:24px;font-weight:800;color:#fff;text-decoration:none}
+.site-footer h2{margin:0 0 12px;font-size:16px;color:#ffadd0}
+.site-footer ul{list-style:none;margin:0;padding:0}
+.site-footer li{margin:0 0 10px}
+.site-footer a{color:#e3e9ed;text-underline-offset:4px}
+.site-footer a:hover{color:#fff}
+.site-footer a:focus-visible{outline:2px solid #ffadd0;outline-offset:4px}
+.site-footer .footer-identity p{margin:5px 0;color:#c4ced2}
+.site-footer .footer-bottom{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px;margin-top:30px;padding-top:16px;border-top:1px solid #54616a;color:#c4ced2;font-size:13px}
+@media(max-width:760px){.site-footer .footer-layout{grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}.site-footer .footer-identity{grid-column:1/-1}}
+@media(max-width:380px){.site-footer .footer-layout{grid-template-columns:1fr}}
+
+.site-footer .footer-shop{display:inline-flex;align-items:center;gap:7px}.site-footer .footer-shop-logo{position:relative;display:block;width:83px;height:24px;flex:none;overflow:hidden;border-radius:3px}.site-footer .footer-shop-logo img{position:absolute;top:50%;left:50%;width:235%;max-width:none;height:auto;transform:translate(-50%,-50%)}
+
+.why-cover{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;object-position:center 60%;border-radius:14px;margin-bottom:18px}
+#why-hengxin{scroll-margin-top:100px}
+/* Supplier purchase overview */
+.why-table-wrap{overflow:auto;margin:16px 0 20px;border-left:5px solid var(--pink);background:#f4e8ed;color:#18252b}
+.why-evidence{width:100%;min-width:580px;border-collapse:collapse;background:transparent}
+.why-evidence caption{text-align:left;padding:12px 14px;font-weight:700;color:inherit}
+.why-evidence th,.why-evidence td{padding:12px 14px;text-align:left;vertical-align:top;border-bottom:1px solid #e0cbd4}
+.why-evidence thead th{background:#eddae2;color:inherit}
+.why-evidence tbody th{min-width:135px}
+.why-evidence tbody tr:last-child>*{border-bottom:0}
+.why-evidence tbody td:last-child{min-width:145px}
+
+/* Procurement comparison tables */
+.procurement-table .why-evidence{min-width:420px}
+.procurement-table .why-evidence td:last-child{min-width:0}
+.procurement-table .why-evidence tbody th{min-width:100px}
+
+/* Quick entry points and article comparison tables */
+.catalog-start{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;max-width:720px;padding:0;margin:18px 0;list-style:none}
+.catalog-start a{display:block;height:100%;padding:12px 15px;border:1px solid #edd1dc;border-radius:10px;background:#fff;color:#293036;text-decoration:none}
+.catalog-start a:hover{border-color:var(--pink)}
+.catalog-start strong,.catalog-start span{display:block}
+.catalog-start strong{color:#a71e48}
+.catalog-start span{font-size:.92em}
+.article-buying{margin:20px 0 24px;scroll-margin-top:100px}
+.article-buying .why-evidence th,.article-buying .why-evidence td{vertical-align:top;text-align:left}
+@media(max-width:380px){.catalog-start{grid-template-columns:1fr}}
+
+
+.why-pitch-lead{margin:0 0 14px;font-size:clamp(18px,2.5vw,24px);font-weight:700;color:#36232d}
+
+#seafood-quality ~ .procurement-table .why-evidence{min-width:0}
+#seafood-quality ~ .procurement-table .why-evidence tbody th{min-width:0;width:34%}
+
+.catalog-actions{display:flex;flex-wrap:wrap;gap:12px 24px}
+.catalog-actions .btn{background:#f4e8ed;border-left:5px solid var(--pink);border-radius:0;color:#18252b;font-weight:700}
