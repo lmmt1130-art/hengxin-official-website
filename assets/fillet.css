@@ -1,0 +1,13 @@
+#salmon-fillet{scroll-margin-top:104px;padding-block:42px;color:var(--dark);line-height:1.75}
+#salmon-fillet h2{font-size:clamp(24px,4vw,36px);margin:8px 0}
+#salmon-fillet table{width:100%;border-collapse:collapse;text-align:left}
+#salmon-fillet caption{text-align:left;padding:16px 0;font-weight:700}
+#salmon-fillet thead{background:#f9eef2}
+#salmon-fillet :is(th,td){padding:14px;border-bottom:1px solid #eadfe3;text-align:left}
+#salmon-fillet a{color:#ab1743;font-weight:700;text-decoration:underline;text-underline-offset:4px;display:inline-block;padding-block:8px}
+.fillet-terms{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:24px}
+.fillet-terms h3{font-size:18px;margin:0}
+@media(max-width:680px){.fillet-terms{grid-template-columns:1fr;gap:8px}
+#salmon-fillet :is(th,td){padding:8px 4px;font-size:14px}
+#salmon-fillet tr>:nth-child(3){display:none}
+#salmon-fillet tr>:last-child{width:5em}}
